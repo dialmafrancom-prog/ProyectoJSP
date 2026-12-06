@@ -7,10 +7,11 @@
 	public class MySQLConexion {
 
 	    private static final String URL =
-	            "jdbc:mysql://localhost:3306/bd_ferreteria_limacentro?useSSL=false&serverTimezone=America/Lima"
+	    		
+	            "jdbc:mysql://localhost:3306/bd_ferreteria_limacentro"
 	            + "?useSSL=false"
 	            + "&allowPublicKeyRetrieval=true"
-	            + "&serverTimezone=UTC";
+	            + "&serverTimezone=America/Lima";
 
 	    private static final String USUARIO = "root";
 
