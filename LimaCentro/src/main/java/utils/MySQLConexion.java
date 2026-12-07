@@ -14,7 +14,7 @@ public class MySQLConexion {
 
     private static final String USUARIO = "root";
 
-    private static final String CLAVE = "TU_CLAVE_DE_MYSQL";
+    private static final String CLAVE = "200498";
 
     public static Connection getConexion() {
 
